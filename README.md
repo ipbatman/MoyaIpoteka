@@ -64,4 +64,4 @@ payment = loan × monthlyRate / (1 − (1 + monthlyRate)^(-months))
 
 ## Поддержать проект
 
-[Boosty — поддержать разработку](https://boosty.to/ipbatman/donate)
+&#10084;&#65039; [Boosty — поддержать разработку](https://boosty.to/ipbatman/donate)
